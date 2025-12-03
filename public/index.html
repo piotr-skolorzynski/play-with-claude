@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Mood Recipe Recommender</title>
+    <link rel="stylesheet" href="styles.css" />
+    <script src="https://cdn.tailwindcss.com"></script>
+  </head>
+  <body class="bg-gradient-to-br from-purple-100 to-pink-100 min-h-screen">
+    <div class="container mx-auto px-4 py-8 max-w-4xl">
+      <header class="text-center mb-8">
+        <h1 class="text-5xl font-bold text-purple-800 mb-2">
+          🍳 Mood Recipe Recommender
+        </h1>
+        <p class="text-gray-600 text-lg">
+          Select your mood and discover the perfect recipe!
+        </p>
+      </header>
+
+      <!-- Mood Selection Section -->
+      <div id="moodSection" class="bg-white rounded-lg shadow-lg p-8 mb-6">
+        <h2 class="text-2xl font-semibold text-gray-800 mb-6 text-center">
+          How are you feeling today?
+        </h2>
+        <div class="grid grid-cols-2 md:grid-cols-3 gap-4" id="moodButtons">
+          <!-- Mood buttons will be dynamically generated -->
+        </div>
+      </div>
+
+      <!-- Recipe Display Section -->
+      <div
+        id="recipeSection"
+        class="hidden bg-white rounded-lg shadow-lg p-8 recipe-card"
+      >
+        <div class="flex justify-between items-start mb-4">
+          <h2 class="text-3xl font-bold text-purple-800">Your Recipe</h2>
+          <button
+            id="newRecipeBtn"
+            class="bg-purple-600 hover:bg-purple-700 text-white px-4 py-2 rounded-lg transition"
+          >
+            Get Another Recipe
+          </button>
+        </div>
+
+        <div id="recipeContent">
+          <!-- Recipe content will be displayed here -->
+        </div>
+      </div>
+
+      <!-- Loading Spinner -->
+      <div id="loading" class="hidden text-center py-8">
+        <div
+          class="inline-block animate-spin rounded-full h-12 w-12 border-b-2 border-purple-600"
+        ></div>
+        <p class="mt-4 text-gray-600">Finding your perfect recipe...</p>
+      </div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
